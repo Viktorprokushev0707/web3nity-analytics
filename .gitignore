@@ -1,0 +1,4 @@
+.DS_Store
+.staticrypt.json
+*.original.html
+node_modules/
